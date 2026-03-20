@@ -1,0 +1,10 @@
+# 미션 컴퓨터 출력 항목 (true/false)
+# 파일이 없으면 전체 항목 출력
+
+operating_system=true
+operating_system_version=true
+cpu_type=true
+cpu_core_count=true
+memory_size=true
+cpu_usage=true
+memory_usage=true
