@@ -1,10 +1,22 @@
-# 미션 컴퓨터 출력 항목 (true/false)
-# 파일이 없으면 전체 항목 출력
+# 출력 항목 설정 파일 (true/false)
+# 형식: key=value
 
-operating_system=true
-operating_system_version=true
-cpu_type=true
-cpu_core_count=true
-memory_size=true
-cpu_usage=true
-memory_usage=true
+# 시스템 기본 정보
+info.operating_system=true
+info.operating_system_version=true
+info.cpu_type=true
+info.cpu_cores=true
+info.memory_size=true
+
+# 시스템 부하 정보
+load.cpu_realtime_usage=true
+load.memory_realtime_usage=true
+
+# 센서 스트림 표시 항목
+sensor.timestamp=true
+sensor.mars_base_internal_temperature=true
+sensor.mars_base_external_temperature=true
+sensor.mars_base_internal_humidity=true
+sensor.mars_base_external_illuminance=true
+sensor.mars_base_internal_co2=true
+sensor.mars_base_internal_oxygen=true
